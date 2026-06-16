@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A clean, fast, mobile-first static site demo built with vanilla HTML, CSS, and JavaScript — no frameworks, no dependencies." />
+    <title>Static Site Demo — Vanilla HTML / CSS / JS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="#top">Erasmus&nbsp;Mundial</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow">Demo · Vanilla static site</p>
+        <h1>Clean, fast, mobile-first — with zero dependencies.</h1>
+        <p class="lede">
+          This page is built entirely with plain HTML, CSS, and JavaScript.
+          No frameworks, no build tools, no CDNs, no external fonts. It loads
+          instantly and hosts anywhere, including AWS Amplify.
+        </p>
+        <a class="button" href="#features">See what's inside</a>
+      </section>
+
+      <section id="about" class="section">
+        <h2>Academic, global, trustworthy</h2>
+        <p>
+          The design leans on restraint: confident typography, generous spacing,
+          and a tight palette. Oxford blue grounds the page, parchment cream keeps
+          it warm and readable, and muted gold marks the moments that matter.
+        </p>
+      </section>
+
+      <section id="features" class="section">
+        <h2>Built on the essentials</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>System fonts only</h3>
+            <p>Native typefaces mean nothing to download and a familiar, fast read on every device.</p>
+          </article>
+          <article class="card">
+            <h3>Mobile-first layout</h3>
+            <p>Styled for small screens first, then enhanced upward — never the other way around.</p>
+          </article>
+          <article class="card">
+            <h3>No dependencies</h3>
+            <p>One HTML file, one stylesheet, one small script. Nothing to install or maintain.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <h2>One small, honest stack</h2>
+        <p>
+          Open <code>index.html</code> in a browser and it just works. The only
+          JavaScript on this page toggles the mobile menu and updates the year below.
+        </p>
+        <a class="button" href="https://github.com/SigynVS" target="_blank" rel="noopener noreferrer">View GitHub</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Erasmus Mundial — demo by Brian Justice. Built with vanilla HTML, CSS &amp; JS.</p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
